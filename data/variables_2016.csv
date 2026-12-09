@@ -1,0 +1,20 @@
+variable,description,dtype
+loan_amnt,"сумма кредита, $",float64
+term,—,str
+int_rate,"процентная ставка по кредиту, % годовых (зависимая переменная)",float64
+emp_length,стаж работы заёмщика,str
+home_ownership,жильё заёмщика (RENT / MORTGAGE / OWN / OTHER),str
+annual_inc,"годовой доход заёмщика, $",float64
+issue_d,—,str
+purpose,цель кредита,str
+addr_state,штат заёмщика (двухбуквенный код),str
+dti,"долговая нагрузка: платежи по долгам / месячный доход, %",float64
+fico_range_low,—,float64
+fico_range_high,—,float64
+application_type,—,str
+issue_year,—,float64
+fico,кредитный балл заёмщика = (fico_range_low + fico_range_high) / 2,float64
+term60,"срок кредита: 1 = 60 месяцев, 0 = 36 месяцев",int64
+unemp,"безработица в штате, среднее за 2016 год, % рабочей силы (BLS)",float64
+med_inc,"медианный доход домохозяйства в штате, 2016, $ (Census H-8)",float64
+log_med_inc,натуральный логарифм med_inc,float64
